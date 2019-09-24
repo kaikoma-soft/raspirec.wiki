@@ -23,7 +23,7 @@
 
 ## スクリーンショット
 
-* [](<img src="wiki/images/top.png" width = "220px" >)
+* ![](https://github.com/kaikoma-soft/raspirec.wiki.git/images/top.png)
 
 
 ## ステータス
