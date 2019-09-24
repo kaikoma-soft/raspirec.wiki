@@ -23,7 +23,7 @@
 
 ## スクリーンショット
 
-* ![](https://github.com/kaikoma-soft/raspirec.wiki.git/images/top.png)
+* ![](https://github.com/kaikoma-soft/raspirec.wiki.git/wiki/images/top.png)
 
 
 ## ステータス
