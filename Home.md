@@ -23,7 +23,8 @@
 
 ## スクリーンショット
 
-| ![](https://github.com/kaikoma-soft/raspirec/wiki/images/top.png)|![](https://github.com/kaikoma-soft/raspirec/wiki/images/prg_tbl.png)
+| ![](https://github.com/kaikoma-soft/raspirec/wiki/images/top.png)|![](https://github.com/kaikoma-soft/raspirec/wiki/images/prg_tbl.png)|
+|||
 
 
 ## ステータス
