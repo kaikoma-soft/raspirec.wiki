@@ -23,7 +23,7 @@
 
 ## スクリーンショット
 
-* ![画像の説明](wiki/images/top.png)
+* <img src="wiki/images/top.png" width = "220px" >
 
 
 ## ステータス
