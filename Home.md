@@ -23,7 +23,7 @@
 
 ## スクリーンショット
 
-* <img src="wiki/images/top.png" width = "220px" >
+* [](<img src="wiki/images/top.png" width = "220px" >)
 
 
 ## ステータス
